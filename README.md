@@ -29,7 +29,7 @@ All OutSystems skills except `outsystems` are Beta features. See [OutSystems' RE
 | --- | --- | --- |
 | `.kiro/steering/workspace-layout.md` | Always | Keeps project files in the project root and SDD Base read-only |
 | `.kiro/steering/project.md` | Always | Default rules for ODC work: Reactive Web only, no custom code, made-up data, confirm every tenant write. Change them to suit your project |
-| `.kiro/steering/project-scaffold.md` | Always | On a new project, proposes a folder structure (`Prompts/`, `Reports/`, project steering, README) and creates it only after you confirm |
+| `.kiro/steering/project-scaffold.md` | Always | On a new project, proposes a folder structure (`Prompts/`, `Reports/` with `build/` and `screenshots/`, project steering, README). When the graph diff is on, it adds a `.gitignore` that keeps the raw graph files out of git, because they contain the signed-in user's stamp. Creates it only after you confirm |
 | `.kiro/steering/graph-diff.md` | Always | Asks whether you want a graph diff after each publish, and an optional log check. See [GRAPH-DIFF.md](GRAPH-DIFF.md) |
 | `.kiro/steering/outsystems-ui.md` | Manual (`#outsystems-ui`) | Points Kiro at the OutSystems UI references in `vendor/outsystems-ui/docs-ai/` |
 | `.kiro/steering/sftdd.md` | Manual (`#sftdd`) | Spec-First TDD workflow, for Playwright tests in `e2e/` |
