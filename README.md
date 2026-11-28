@@ -2,7 +2,7 @@
 
 SDD Base: a Kiro base for building [OutSystems Developer Cloud (ODC)](https://www.outsystems.com) apps through the OutSystems MCP server, with spec-driven development (SDD).
 
-It is built on a snapshot of the Kiro Power from OutSystems' distribution repo, [OutSystems/outsystems-mcp](https://github.com/OutSystems/outsystems-mcp), trimmed to Kiro only. It adds my steering files, an opt-in graph diff check and a few read-only references. This is not an official OutSystems repo and is not kept in sync automatically.
+It is built on a snapshot of the Kiro Power from OutSystems' distribution repo, [OutSystems/outsystems-mcp](https://github.com/OutSystems/outsystems-mcp), trimmed to Kiro only. It adds my steering files, an opt-in graph diff check, an opt-in usage record and a few read-only references. This is not an official OutSystems repo and is not kept in sync automatically.
 
 ## What you get
 
@@ -63,9 +63,9 @@ Use it as one root of a multi-root Kiro workspace, with your project as the othe
 4. **Sign in.** The OAuth sign-in opens in your browser on the first OutSystems tool call.
 5. **Open the workspace.** Add `SDD Base` and your project folder to one Kiro workspace. The steering files and the status watcher load from SDD Base. Don't edit the status watcher's `tools` list or its `sleep`-only shell setting, since those keep it read-only.
 
-On your first spec in a new project folder, Kiro offers to create the project structure. Then start a project the way the [Employee Catalog builds](https://github.com/michaeldeguzman/employee-catalog-builds) did: write requirements as a Kiro spec, answer the graph diff question, convert the spec for `outsystems-spec-driven-build`, confirm before every tenant write and publish, and check each published revision against the requirements.
+On your first spec in a new project folder, Kiro offers to create the project structure. Then start a project the way the [Employee Catalog](https://github.com/michaeldeguzman/employee-catalog-builds), [FeedbackNotes](https://github.com/michaeldeguzman/feedbacknotes-build) and [Asset Checkout](https://github.com/michaeldeguzman/assetcheckout-build) builds did: write requirements as a Kiro spec, answer the graph diff and usage questions, convert the spec for `outsystems-spec-driven-build`, confirm before every tenant write and publish, and check each published revision against the requirements.
 
-If you only want the Power in a single-root project, step 2 is enough. Copy `.kiro/steering/graph-diff.md` and `.kiro/agents/status-watcher.json` into your project's `.kiro` folder to get the graph diff question and the status watcher.
+If you only want the Power in a single-root project, step 2 is enough. Copy `.kiro/steering/graph-diff.md`, `.kiro/steering/usage.md` and `.kiro/agents/status-watcher.json` into your project's `.kiro` folder to get the graph diff and usage questions and the status watcher.
 
 ## Repository layout
 
@@ -85,6 +85,10 @@ GRAPH-DIFF.md                            how the graph diff works and how to set
 To refresh the Power, compare `version` in [`kiro/outsystems/plugin.json`](kiro/outsystems/plugin.json) with the latest `main` of [OutSystems/outsystems-mcp](https://github.com/OutSystems/outsystems-mcp). Then copy over upstream's `kiro/outsystems/` folder, and upstream's `kiro/agents/status-watcher.json` to `.kiro/agents/`. OutSystems publishes no release notes, so the upstream commit history is where changes show up.
 
 Keep `kiro/outsystems/skills/odc-graph-diff/` when you copy. It is not in the upstream repo, so a copy that replaces the whole folder removes it.
+
+## Contributing
+
+SDD Base improves from real builds. If you use it on an ODC app and something is missed, wrong or unclear, open an issue with what you saw: the spec, the step, and what the graph diff, summary check or log check reported. Pull requests are welcome. Don't include `.xre` files or anything with account details.
 
 ## Sources
 
