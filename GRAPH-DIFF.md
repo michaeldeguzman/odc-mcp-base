@@ -47,7 +47,7 @@ Each publish task runs in this order: summary check against the prompt and spec,
 - It runs after the publish, so an unverified change reaches Development first.
 - It shows which elements changed, not whether their values are right. Kiro still checks values against the spec.
 - It checks the model, not the running app. The log check narrows that gap but doesn't close it. Keep the acceptance criteria and browser checks.
-- The graph shows settings, not behaviour, and not every property: label text is stored by hash, so it is not in it. A widget property can be stored on an edge, as an expression child of the element (for example Mandatory, Enabled or Visible on an input). Read the element's edges before writing that something is missing or not set. Write 'not found' only after checking both fields and edges, and say which you checked. The notes list what the graph does not show under "Not shown by the graph", and the browser checks cover it.
+- The graph shows settings, not behaviour, and not every property: label text is stored by hash, so it is not in it. A widget property can be stored on an edge, as an expression child of the element (for example Mandatory and Enabled on an input, or Visible on a container, link, icon or button). Read the element's edges before writing that something is missing or not set. Write 'not found' only after checking both fields and edges, and say which you checked. The notes list what the graph does not show under "Not shown by the graph", and the browser checks cover it.
 - Don't take the scope from Mentor's summary or pending-changes list. In testing, the graph diff showed elements that neither listed.
 - It runs only when Kiro publishes. A publish from ODC Studio shows up at the next Kiro check.
 

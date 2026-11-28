@@ -35,7 +35,7 @@ Recorded <date> after <publish name>. Read-only on the tenant: app_revisions, co
 <"Matched element for element", or: each element the diff shows that Mentor's summary did not mention, and anything the summary claimed that the diff does not show. State only what the graph shows. Mark anything else as an inference.>
 
 ## Not shown by the graph
-<Each property or value the spec depends on that the graph does not show, for example label and title text stored by hash, and the browser check that covers it. A widget property can be stored on an edge, as an expression child of the element (for example Mandatory, Enabled or Visible on an input). Read the element's edges before writing that something is missing or not set. Write 'not found' only after checking both fields and edges, and say which you checked. Or "None".>
+<Each property or value the spec depends on that the graph does not show, for example label and title text stored by hash, and the browser check that covers it. A widget property can be stored on an edge, as an expression child of the element (for example Mandatory and Enabled on an input, or Visible on a container, link, icon or button). Read the element's edges before writing that something is missing or not set. Write 'not found' only after checking both fields and edges, and say which you checked. Or "None".>
 | Item | Why the graph does not show it | Browser check |
 |---|---|---|
 ## Log check

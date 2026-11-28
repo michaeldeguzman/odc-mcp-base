@@ -83,7 +83,7 @@ Only when the spec's requirements.md has `Graph diff: yes`, or `Graph diff: chan
 ## Rules
 
 - Never paste or read the whole graph into the chat. It is several MB. Save it to a file and use the script.
-- A widget property can be stored on an edge, as an expression child of the element (for example Mandatory, Enabled or Visible on an input). Read the element's edges before writing that something is missing or not set. Write 'not found' only after checking both fields and edges, and say which you checked.
+- A widget property can be stored on an edge, as an expression child of the element (for example Mandatory and Enabled on an input, or Visible on a container, link, icon or button). Read the element's edges before writing that something is missing or not set. Write 'not found' only after checking both fields and edges, and say which you checked.
 - Label and title text are stored by hash, so the graph cannot show them. Absence from the graph is never evidence that a property is unset.
 - Layout-only changes (X, Y) and stamp-only changes (last modified by, date, tool) are listed separately. They are not findings on their own, but an unplanned stamp change can show an ODC Studio publish.
 - Treat every revision you did not publish as a finding to explain, even if nothing functional changed.
