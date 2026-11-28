@@ -15,6 +15,7 @@ Terms not listed here keep their meaning from the main requirements.
 ## Verification
 Graph diff: <yes | no> (the main spec's answer is the default)
 Log check: <yes | no>
+Usage: <yes | no> (the main spec's answer is the default)
 ## Notes
 - The browser-checks file covers exactly the ACs marked "Browser: yes".
 ## Last task

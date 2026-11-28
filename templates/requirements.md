@@ -15,6 +15,7 @@
 Graph diff: <yes | change specs only | no>
 <!-- Include the Log check line only when Graph diff is yes or change specs only. Delete it when Graph diff is no. -->
 Log check: <yes | no>
+Usage: <yes | no>
 ## Notes
 - Sample data is made up. No real people, phone numbers or addresses.
 - The browser-checks file covers exactly the ACs marked "Browser: yes".
